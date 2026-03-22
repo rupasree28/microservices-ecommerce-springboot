@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Runique • Liked</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="bg-orbs">
+  <div class="container fade-in">
+    <div class="topbar">
+      <div class="brand">
+        <div class="brand-badge">❤</div>
+        <div>
+          <span>Liked</span>
+          <small>Saved for later</small>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="home.html">Back</a>
+        <button id="clearLikedBtn" class="btn btn-danger">Clear liked</button>
+      </div>
+    </div>
+
+    <section class="section mt">
+      <h2 style="margin:0;">Your favorites</h2>
+      <div id="grid" class="grid" style="margin-top:12px;"></div>
+      <div id="empty" class="muted center" style="padding:20px; display:none;">No liked products yet. Tap ❤ on Home.</div>
+    </section>
+  </div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/home.js"></script>
+  <script>
+    window.PinkCart.initLiked();
+  </script>
+</body>
+</html>
+

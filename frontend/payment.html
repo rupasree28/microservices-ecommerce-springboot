@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Runique • Payment</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="bg-orbs">
+  <div class="container fade-in">
+    <div class="topbar">
+      <div class="brand">
+        <div class="brand-badge">💳</div>
+        <div>
+          <span>Payment</span>
+          <small>Secure fake payment</small>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="checkout.html">Back to Checkout</a>
+        <a class="btn" href="home.html">Home</a>
+      </div>
+    </div>
+
+    <section class="section mt">
+      <h2 style="margin:0;">Order Summary</h2>
+      <div id="summary" class="list mt"></div>
+      <div id="totalRow" class="pill mt" style="font-size:1.1em;">Total: <strong id="total">₹0.00</strong></div>
+
+      <div class="mt" style="margin-top:24px;">
+        <h3 style="margin:0 0 10px;">Payment Details (Demo)</h3>
+        <div class="field full">
+          <label>Card Number</label>
+          <input type="text" id="cardInput" placeholder="4111 1111 1111 1111" maxlength="19"/>
+        </div>
+        <div class="field full" style="margin-top:10px;">
+          <label>UPI ID (optional)</label>
+          <input type="text" id="upiInput" placeholder="user@pay"/>
+        </div>
+        <div class="field full" style="margin-top:10px;">
+          <label>PIN</label>
+          <input type="password" id="pinInput" placeholder="••••" maxlength="6"/>
+        </div>
+      </div>
+
+      <div class="mt" style="display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end; margin-top:24px;">
+        <a class="btn btn-muted" href="checkout.html">Cancel</a>
+        <button type="button" id="payBtn" class="btn btn-primary btn-glow">Pay</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/payment.js"></script>
+  <script>
+    window.PinkCart.initPayment();
+  </script>
+</body>
+</html>

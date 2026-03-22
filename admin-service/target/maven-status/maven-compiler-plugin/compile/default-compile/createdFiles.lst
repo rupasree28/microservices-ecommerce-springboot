@@ -1,0 +1,7 @@
+com\example\adminservice\AdminServiceApplication.class
+com\example\adminservice\feign\NotificationServiceClient$Fallback.class
+com\example\adminservice\feign\NotificationServiceClient.class
+com\example\adminservice\feign\OrderServiceClient.class
+com\example\adminservice\controller\AdminController.class
+com\example\adminservice\dto\OrderResponse.class
+com\example\adminservice\service\AdminService.class

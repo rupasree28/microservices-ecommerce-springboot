@@ -1,0 +1,6 @@
+com\example\notificationservice\controller\NotificationController.class
+com\example\notificationservice\entity\Notification.class
+com\example\notificationservice\service\NotificationService.class
+com\example\notificationservice\controller\dto\NotifyRequest.class
+com\example\notificationservice\NotificationServiceApplication.class
+com\example\notificationservice\repository\NotificationRepository.class

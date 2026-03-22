@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Runique • Seller Dashboard</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="bg-orbs">
+  <div class="container fade-in">
+    <div class="topbar">
+      <div class="brand">
+        <div class="brand-badge">🏷</div>
+        <div>
+          <span>Seller Studio</span>
+          <small>Register • Add products</small>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="home.html">Home</a>
+        <a class="btn" href="orders.html">Orders</a>
+        <a class="btn" href="cart.html">Cart</a>
+      </div>
+    </div>
+
+    <section class="section mt">
+      <h2>Register seller</h2>
+      <form id="sellerForm" class="form">
+        <div class="field">
+          <label>Store name</label>
+          <input id="storeName" placeholder="Rupa Store" required />
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input id="sellerEmail" type="email" placeholder="rupa@gmail.com" required />
+        </div>
+        <div class="field">
+          <label>Phone</label>
+          <input id="sellerPhone" placeholder="9999999999" required />
+        </div>
+        <div class="field">
+          <label>Address</label>
+          <input id="sellerAddress" placeholder="Hyderabad" required />
+        </div>
+        <div class="form-actions">
+          <button id="sellerBtn" class="btn btn-primary btn-glow" type="submit">Register Seller</button>
+          <span class="muted" style="font-size:12px;">API: <code>/api/sellers/register</code></span>
+        </div>
+      </form>
+    </section>
+
+    <section class="section mt">
+      <h2>Add product</h2>
+      <form id="productForm" class="form">
+        <div class="field">
+          <label>Name</label>
+          <input id="pName" placeholder="Pink Glow Serum" required />
+        </div>
+        <div class="field">
+          <label>Price</label>
+          <input id="pPrice" type="number" step="0.01" placeholder="499" required />
+        </div>
+        <div class="field">
+          <label>Category</label>
+          <select id="pCategory" required>
+            <option value="">Select Category</option>
+            <option>Electronics</option>
+            <option>Cosmetics</option>
+            <option>Dresses</option>
+            <option>Stationery</option>
+            <option>Books</option>
+            <option>Furniture</option>
+            <option>Skin Care</option>
+            <option>Groceries</option>
+            <option>Sports</option>
+            <option>Mobiles</option>
+            <option>Baby Products</option>
+            <option>Toys</option>
+            <option>Appliances</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Image URL (optional)</label>
+          <input id="pImage" placeholder="https://..." />
+        </div>
+        <div class="field">
+          <label>Rating (optional)</label>
+          <input id="pRating" type="number" step="0.1" min="0" max="5" placeholder="4.6" />
+        </div>
+        <div class="field full">
+          <label>Description (optional)</label>
+          <textarea id="pDesc" placeholder="Short description"></textarea>
+        </div>
+        <div class="form-actions">
+          <button id="productBtn" class="btn btn-primary btn-glow" type="submit">Add Product</button>
+          <span class="muted" style="font-size:12px;">API: <code>/api/products</code></span>
+        </div>
+      </form>
+    </section>
+
+    <section class="section mt">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+        <h2 style="margin:0;">My products (by sellerId)</h2>
+        <button id="myProductsBtn" class="btn btn-primary">Refresh</button>
+      </div>
+      <div id="grid" class="grid" style="margin-top:12px;"></div>
+      <div id="empty" class="muted center" style="padding:18px; display:none;">No products yet.</div>
+      <div class="muted" style="font-size:12px; margin-top:8px;">API: <code>/api/products/seller</code> (if implemented by backend)</div>
+    </section>
+  </div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/seller.js"></script>
+  <script>
+    window.PinkCart.initSeller();
+  </script>
+</body>
+</html>
+

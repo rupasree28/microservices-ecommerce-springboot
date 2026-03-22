@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Runique • Profile</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="bg-orbs">
+  <div class="container fade-in">
+    <div class="topbar navbar">
+      <div class="brand">
+        <div class="brand-badge">👤</div>
+        <div>
+          <span>My Profile</span>
+          <small>Account • Addresses • Orders</small>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="home.html">🏠 Home</a>
+        <a class="btn" href="orders.html">📦 Orders</a>
+        <a class="btn" href="cart.html">🛒 Cart</a>
+      </div>
+    </div>
+
+    <section class="section mt">
+      <h2>Account details</h2>
+      <div class="form">
+        <div class="field">
+          <label>Name</label>
+          <input id="uName" />
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input id="uEmail" type="email" />
+        </div>
+        <div class="field">
+          <label>Phone</label>
+          <input id="uPhone" />
+        </div>
+        <div class="field full">
+          <label>Default address</label>
+          <textarea id="uAddress"></textarea>
+        </div>
+        <div class="form-actions">
+          <button id="saveProfileBtn" class="btn btn-primary btn-glow" type="button">Save profile</button>
+          <button id="logoutProfileBtn" class="btn btn-danger" type="button">Logout</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section mt">
+      <h2>Saved addresses</h2>
+      <div id="addrList" class="list"></div>
+      <div class="muted" style="font-size:12px; margin-top:8px;">Checkout will let you pick an address before placing orders.</div>
+    </section>
+  </div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/profile.js"></script>
+  <script>
+    window.PinkCart.initProfile();
+  </script>
+</body>
+</html>
+

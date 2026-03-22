@@ -1,0 +1,12 @@
+com\example\authservice\service\impl\UserServiceImpl.class
+com\example\authservice\controller\AuthController.class
+com\example\authservice\entity\User.class
+com\example\authservice\service\UserService.class
+com\example\authservice\controller\dto\RegisterRequest.class
+com\example\authservice\security\JwtUtil.class
+com\example\authservice\security\SecurityConfig.class
+com\example\authservice\AuthServiceApplication.class
+com\example\authservice\controller\dto\AuthResponse.class
+com\example\authservice\security\JwtAuthenticationFilter.class
+com\example\authservice\controller\dto\AuthRequest.class
+com\example\authservice\repository\UserRepository.class

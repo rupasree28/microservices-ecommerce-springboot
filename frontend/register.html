@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Runique • Register</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="bg-orbs">
+  <div class="container fade-in">
+    <div class="topbar navbar">
+      <div class="brand">
+        <div class="brand-badge">🛍</div>
+        <div>
+          <span>Runique</span>
+          <small>Create your account</small>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="index.html">Back</a>
+        <a class="btn btn-primary" href="login.html">Login</a>
+      </div>
+    </div>
+
+    <div class="section mt form-container">
+      <h2>Register</h2>
+      <form id="registerForm" class="form" autocomplete="on">
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" name="username" placeholder="rupa" minlength="3" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="rupa@gmail.com" required />
+        </div>
+        <div class="field full">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="min 6 characters" minlength="6" required />
+        </div>
+        <div class="form-actions">
+          <button id="registerBtn" class="btn btn-primary btn-glow" type="submit">Create account</button>
+          <a class="btn btn-muted" href="login.html">Already have an account?</a>
+        </div>
+      </form>
+      <div class="muted" style="font-size:12px; margin-top:10px;">
+        Auth API: <code>/api/auth/register</code>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/auth.js"></script>
+  <script>
+    window.PinkCart.bindRegister();
+  </script>
+</body>
+</html>
+

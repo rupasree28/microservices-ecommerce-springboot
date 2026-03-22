@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Runique • Checkout</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="bg-orbs">
+  <div class="container fade-in">
+    <div class="topbar">
+      <div class="brand">
+        <div class="brand-badge">💳</div>
+        <div>
+          <span>Checkout</span>
+          <small>Order + Wallet payment</small>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="cart.html">Back to Cart</a>
+        <a class="btn" href="home.html">Home</a>
+      </div>
+    </div>
+
+    <section class="section mt">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+        <h2 style="margin:0;">Review</h2>
+        <div class="pill">Cart total: <strong style="margin-left:6px;" id="total">₹0.00</strong></div>
+      </div>
+
+      <div class="mt">
+        <h3 style="margin:0 0 6px; font-size:15px;">Delivery address</h3>
+        <div class="field full">
+          <label>Select address</label>
+          <select id="addressSelect" required>
+            <option value="">Select delivery address</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="summary" class="list mt"></div>
+      <div id="empty" class="muted center" style="padding:20px; display:none;">Your cart is empty.</div>
+
+      <div class="mt" style="display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end;">
+        <button type="button" id="placeBtn" class="btn btn-primary btn-glow">Order Now</button>
+      </div>
+    </section>
+
+    <div class="modal" id="successModal" aria-hidden="true">
+      <div class="modal-card">
+        <h2 style="margin:0 0 8px; font-family:Montserrat, Poppins, sans-serif;">Payment Success</h2>
+        <p class="muted" style="margin:0 0 14px;">Your order is placed and wallet payment completed.</p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-primary btn-glow" href="orders.html">View Orders</a>
+          <a class="btn" href="home.html">Continue Shopping</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/checkout.js"></script>
+  <script>
+    window.PinkCart.initCheckout();
+  </script>
+</body>
+</html>
+

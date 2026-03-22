@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Runique • Login</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="bg-orbs">
+  <div class="container fade-in">
+    <div class="topbar navbar">
+      <div class="brand">
+        <div class="brand-badge">🛍</div>
+        <div>
+          <span>Runique</span>
+          <small>Login</small>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="index.html">Back</a>
+        <a class="btn btn-primary" href="register.html">Create account</a>
+      </div>
+    </div>
+
+    <div class="section mt form-container">
+      <h2>Sign in</h2>
+      <form id="loginForm" class="form" autocomplete="on">
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" name="username" placeholder="rupa" required />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="••••••••" required />
+        </div>
+        <div class="form-actions">
+          <button id="loginBtn" class="btn btn-primary btn-glow" type="submit">Login</button>
+          <a class="btn btn-muted" href="home.html">Continue as Guest</a>
+        </div>
+      </form>
+      <div class="muted" style="font-size:12px; margin-top:10px;">
+        Auth API: <code>/api/auth/login</code> (via gateway <code>localhost:8080</code>)
+      </div>
+    </div>
+  </div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/auth.js"></script>
+  <script>
+    window.PinkCart.bindLogin();
+  </script>
+</body>
+</html>
+
